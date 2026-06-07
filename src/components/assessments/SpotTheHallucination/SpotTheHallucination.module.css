@@ -1,0 +1,73 @@
+.checkBtn {
+  composes: checkBtn from '../shared/controls.module.css';
+}
+.resultTag {
+  composes: resultTag from '../shared/controls.module.css';
+}
+.hint {
+  composes: hint from '../shared/controls.module.css';
+  margin-top: 0.75rem;
+}
+
+.intro {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin: 0 0 0.75rem;
+}
+
+.passage {
+  font-size: 1.05rem;
+  line-height: 2;
+  color: var(--text);
+  margin: 0;
+}
+
+/* Clickable token rendered inline as a button. */
+.token {
+  font: inherit;
+  font-size: inherit;
+  color: var(--text);
+  background: transparent;
+  border: none;
+  border-bottom: 2px dotted var(--text-muted);
+  border-radius: 3px;
+  padding: 0.05em 0.2em;
+  margin: 0;
+  cursor: pointer;
+  transition: background 0.12s ease, border-color 0.12s ease;
+}
+
+.token:hover:not(:disabled) {
+  background: var(--accent-soft);
+  border-bottom-color: var(--accent);
+}
+
+.token:disabled {
+  cursor: default;
+}
+
+.flagged {
+  background: var(--accent-soft);
+  border-bottom: 2px solid var(--accent);
+  color: var(--accent);
+}
+
+/* Post-commit states */
+.truePos {
+  background: var(--correct-soft);
+  border-bottom: 2px solid var(--correct);
+  color: var(--correct);
+}
+
+.missed {
+  background: transparent;
+  border-bottom: 2px dashed var(--incorrect);
+  color: var(--incorrect);
+}
+
+.falsePos {
+  background: var(--incorrect-soft);
+  border-bottom: 2px solid var(--incorrect);
+  color: var(--incorrect);
+  text-decoration: line-through;
+}

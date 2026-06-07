@@ -1,0 +1,117 @@
+.options {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.hint {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin: 0 0 0.25rem;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.8rem 0.95rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  cursor: pointer;
+  transition:
+    border-color 0.15s ease,
+    background 0.15s ease,
+    transform 0.05s ease;
+  background: var(--surface);
+}
+
+.option:hover {
+  border-color: var(--accent-border);
+}
+
+.option:active {
+  transform: scale(0.995);
+}
+
+.locked {
+  cursor: default;
+}
+
+.locked:hover {
+  border-color: var(--border);
+}
+
+.input {
+  width: 1.05rem;
+  height: 1.05rem;
+  accent-color: var(--accent);
+  flex-shrink: 0;
+}
+
+.label {
+  flex: 1;
+  color: var(--text);
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.mark {
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+/* Per-option committed states */
+.opt_selected {
+  border-color: var(--accent-border);
+  background: var(--accent-soft);
+}
+
+.opt_right {
+  border-color: var(--correct);
+  background: var(--correct-soft);
+}
+
+.opt_right .mark {
+  color: var(--correct);
+}
+
+.opt_wrong {
+  border-color: var(--incorrect);
+  background: var(--incorrect-soft);
+}
+
+.opt_wrong .mark {
+  color: var(--incorrect);
+}
+
+/* Action row */
+.checkBtn {
+  font: inherit;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #fff;
+  background: var(--accent);
+  border: none;
+  border-radius: 9px;
+  padding: 0.55rem 1.1rem;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.checkBtn:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.checkBtn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.resultTag {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--text);
+}

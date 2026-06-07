@@ -1,0 +1,174 @@
+.checkBtn {
+  composes: checkBtn from '../shared/controls.module.css';
+}
+.resultTag {
+  composes: resultTag from '../shared/controls.module.css';
+}
+.hint {
+  composes: hint from '../shared/controls.module.css';
+  margin-top: 0.85rem;
+}
+
+/* Before/after panes ----------------------------------------------------- */
+.diff {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: stretch;
+  gap: 0.6rem;
+}
+
+.pane {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.7rem 0.85rem;
+  background: var(--surface);
+}
+
+.before {
+  border-color: var(--incorrect);
+  background: var(--incorrect-soft);
+}
+
+.after {
+  border-color: var(--correct);
+  background: var(--correct-soft);
+}
+
+.paneLabel {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  margin-bottom: 0.35rem;
+}
+
+.before .paneLabel {
+  color: var(--incorrect);
+}
+
+.after .paneLabel {
+  color: var(--correct);
+}
+
+.promptText {
+  margin: 0;
+  font-family: var(--mono);
+  font-size: 0.88rem;
+  line-height: 1.45;
+  color: var(--text);
+  white-space: pre-wrap;
+}
+
+.arrow {
+  align-self: center;
+  font-size: 1.4rem;
+  color: var(--text-muted);
+}
+
+/* Stack the panes on narrow viewports. */
+@media (max-width: 560px) {
+  .diff {
+    grid-template-columns: 1fr;
+  }
+  .arrow {
+    transform: rotate(90deg);
+    justify-self: center;
+  }
+}
+
+/* Improvement checklist -------------------------------------------------- */
+.checklist {
+  list-style: none;
+  margin: 0.4rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.7rem 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  cursor: pointer;
+  transition:
+    border-color 0.15s ease,
+    background 0.15s ease,
+    transform 0.05s ease;
+}
+
+.row:hover:not(.locked) {
+  border-color: var(--accent-border);
+}
+
+.row:active:not(.locked) {
+  transform: scale(0.995);
+}
+
+.locked {
+  cursor: default;
+}
+
+.checkbox {
+  width: 1.05rem;
+  height: 1.05rem;
+  accent-color: var(--accent);
+  flex-shrink: 0;
+}
+
+.rowLabel {
+  flex: 1;
+  color: var(--text);
+  font-size: 0.97rem;
+  line-height: 1.4;
+}
+
+.mark {
+  font-weight: 700;
+  font-size: 1.05rem;
+  flex-shrink: 0;
+}
+
+/* Pre-commit selected */
+.row_selected {
+  border-color: var(--accent-border);
+  background: var(--accent-soft);
+}
+
+/* Post-commit states */
+.row_right {
+  border-color: var(--correct);
+  background: var(--correct-soft);
+}
+.row_right .mark {
+  color: var(--correct);
+}
+
+.row_wrong {
+  border-color: var(--incorrect);
+  background: var(--incorrect-soft);
+}
+.row_wrong .mark {
+  color: var(--incorrect);
+}
+
+/* Applied improvement the user missed — dashed highlight, "+" mark */
+.row_missed {
+  border-style: dashed;
+  border-color: var(--correct);
+}
+.row_missed .mark {
+  color: var(--correct);
+}
+
+.why {
+  margin: 0.3rem 0 0 1.7rem;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: var(--text-muted);
+}

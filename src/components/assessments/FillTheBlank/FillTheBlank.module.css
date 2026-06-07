@@ -1,0 +1,64 @@
+.checkBtn {
+  composes: checkBtn from '../shared/controls.module.css';
+}
+.resultTag {
+  composes: resultTag from '../shared/controls.module.css';
+}
+
+.sentence {
+  font-size: 1.05rem;
+  line-height: 2.2;
+  color: var(--text);
+  margin: 0;
+}
+
+.blankWrap {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.35rem;
+}
+
+.blank {
+  font: inherit;
+  font-size: 1rem;
+  text-align: center;
+  color: var(--text);
+  background: var(--surface);
+  border: none;
+  border-bottom: 2px solid var(--accent-border);
+  border-radius: 4px 4px 0 0;
+  padding: 0.1rem 0.3rem;
+  margin: 0 0.15rem;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.blank:focus {
+  outline: none;
+  background: var(--accent-soft);
+  border-bottom-color: var(--accent);
+}
+
+.blankIdle {
+  /* default */
+}
+
+.blankRight {
+  border-bottom-color: var(--correct);
+  background: var(--correct-soft);
+  color: var(--text);
+}
+
+.blankWrong {
+  border-bottom-color: var(--incorrect);
+  background: var(--incorrect-soft);
+  color: var(--text);
+  text-decoration: line-through;
+  text-decoration-color: var(--incorrect);
+}
+
+.answerHint {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--correct);
+  white-space: nowrap;
+}

@@ -1,0 +1,167 @@
+.empty {
+  color: var(--text-muted);
+  font-size: 1rem;
+  padding: 1.5rem 0;
+}
+
+.bestGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+.bestCard {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  padding: 1rem 1.1rem;
+}
+
+.bestHeader {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.6rem;
+}
+
+.bestTitle {
+  font-weight: 600;
+  color: var(--text);
+  text-decoration: none;
+  font-size: 0.98rem;
+}
+
+.bestTitle:hover {
+  color: var(--accent);
+}
+
+.retake {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.retake:hover {
+  text-decoration: underline;
+}
+
+.bestBody {
+  display: flex;
+  align-items: baseline;
+  gap: 0.55rem;
+}
+
+.bestScore {
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1;
+}
+
+.bestMeta {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.notTaken {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+/* Score color coding */
+.good {
+  color: var(--correct);
+}
+.ok {
+  color: var(--accent);
+}
+.low {
+  color: var(--incorrect);
+}
+
+.logHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.clearBtn {
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--incorrect);
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.4rem 0.8rem;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.clearBtn:hover {
+  border-color: var(--incorrect);
+  background: var(--incorrect-soft);
+}
+
+.log {
+  list-style: none;
+  margin: 0.5rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.logItem {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+.logScore {
+  flex-shrink: 0;
+  font-size: 1.15rem;
+  font-weight: 700;
+  width: 3.2rem;
+}
+
+.logMain {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-width: 0;
+}
+
+.logTitle {
+  font-weight: 600;
+  color: var(--text);
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.logTitle:hover {
+  color: var(--accent);
+}
+
+.logDetail {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.logDate {
+  flex-shrink: 0;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+}

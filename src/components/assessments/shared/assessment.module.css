@@ -1,0 +1,90 @@
+/* Shared chrome for every assessment widget. */
+
+.shell {
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface);
+  padding: 1.25rem 1.35rem;
+  position: relative;
+}
+
+/* Inline mode: a self-contained card that sits inside article prose. */
+.inline {
+  margin: 1.75rem 0;
+  box-shadow: var(--shadow);
+}
+
+/* Test mode: flatter, fills the step container, no extra vertical margin. */
+.test {
+  margin: 0;
+  box-shadow: none;
+  border: none;
+  padding: 0;
+  background: transparent;
+}
+
+.badge {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  background: var(--accent-soft);
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  margin-bottom: 0.75rem;
+}
+
+.question {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text);
+  margin: 0 0 1rem;
+  line-height: 1.4;
+}
+
+.test .question {
+  font-size: 1.35rem;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.footer {
+  margin-top: 1rem;
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* Feedback block --------------------------------------------------------- */
+.feedback {
+  margin-top: 1rem;
+  padding: 0.8rem 0.95rem;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  background: var(--surface-2);
+  border-left: 3px solid var(--border);
+  color: var(--text);
+}
+
+.feedback_correct {
+  background: var(--correct-soft);
+  border-left-color: var(--correct);
+}
+
+.feedback_incorrect {
+  background: var(--incorrect-soft);
+  border-left-color: var(--incorrect);
+}
+
+.feedback_partial {
+  background: var(--accent-soft);
+  border-left-color: var(--accent);
+}
